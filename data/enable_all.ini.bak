@@ -1,0 +1,11 @@
+[ps]
+# event_refractory_threshold_min = 1024
+show_ls_ps = none
+ps_fcn_per_n_bin = 1
+cnn_ps_per_n_bin = 1
+
+[loader_event_reader]
+playback_speed = 0.01
+
+opencl_platform_id = 1
+opencl_device_id = 0
